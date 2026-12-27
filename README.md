@@ -42,7 +42,7 @@ Rainfall Page
 <img width="1293" height="722" alt="Rainfall Page" src="https://github.com/user-attachments/assets/37917ca6-e0f1-41c1-a643-abd554e73c78" />
 
 Temperature Page
-
+<img width="1298" height="727" alt="Temperature Page" src="https://github.com/user-attachments/assets/5c6e2bae-2216-418f-ac87-835fc5124792" />
 
 Humidity Page
 
