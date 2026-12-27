@@ -39,8 +39,10 @@ The report uses one table, **AGRICULTURE**, which holds one row per record.
 | Yield | Crop yield |
 
 Rainfall Page
+<img width="1293" height="722" alt="Rainfall Page" src="https://github.com/user-attachments/assets/37917ca6-e0f1-41c1-a643-abd554e73c78" />
 
 Temperature Page
+
 
 Humidity Page
 
