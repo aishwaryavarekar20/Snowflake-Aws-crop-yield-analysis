@@ -48,7 +48,7 @@ Humidity Page
 <img width="1282" height="720" alt="Humidity Page" src="https://github.com/user-attachments/assets/ba184f49-9e72-405b-bfb6-f22317ff77ae" />
 
 Yield Page 
-
+<img width="1297" height="722" alt="Yield Page" src="https://github.com/user-attachments/assets/0ef317d8-36db-4721-be46-378bb5501d56" />
 
 ## Key Metrics
 
