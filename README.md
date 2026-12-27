@@ -45,6 +45,7 @@ Temperature Page
 <img width="1298" height="727" alt="Temperature Page" src="https://github.com/user-attachments/assets/5c6e2bae-2216-418f-ac87-835fc5124792" />
 
 Humidity Page
+<img width="1282" height="720" alt="Humidity Page" src="https://github.com/user-attachments/assets/ba184f49-9e72-405b-bfb6-f22317ff77ae" />
 
 Yield Page 
 
